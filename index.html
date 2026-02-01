@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GK Fun Quiz 🧠</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Who is the President of India? 🇮🇳</h1>
+
+    <div class="options">
+      <div class="card" onclick="wrongAnswer()">
+        <img id="modiImg" src="modi-option.png" alt="Narendra Modi">
+        <p>Narendra Modi</p>
+      </div>
+
+      <div class="card" onclick="correctAnswer()">
+        <img src="murmu.png" alt="Droupadi Murmu">
+        <p>Droupadi Murmu</p>
+      </div>
+    </div>
+
+    <p id="message"></p>
+  </div>
+
+  <audio id="wrongAudio" src="modi-funny.mp3"></audio>
+  <audio id="clapAudio" src="clap.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
